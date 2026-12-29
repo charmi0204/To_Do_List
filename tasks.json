@@ -1,0 +1,18 @@
+[
+    {
+        "task": "charmi",
+        "completed": true
+    },
+    {
+        "task": "charmi",
+        "completed": true
+    },
+    {
+        "task": "tanvi",
+        "completed": false
+    },
+    {
+        "task": "rutu",
+        "completed": false
+    }
+]
